@@ -1,93 +1,72 @@
 <div align="center">
-
-<img src="./terminal.gif" alt="Terminal animation introducing Gabriel Gomes Mendes" width="720" />
-
-# Gabriel Gomes Mendes
-
-**Building ideas into meaningful solutions through technology.**
-
-Computer Science student at CESAR School · Software Development
-
-<br />
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU-LINKEDIN)
-[![Email](https://img.shields.io/badge/Email-30363D?style=flat-square&logo=gmail&logoColor=white)](mailto:SEU-EMAIL@exemplo.com)
-
+  <img src="assets/piano-header.gif" alt="Pixel art piano with a sheet of music reading: Gabriel Mendes - Welcome to my profile" width="100%">
 </div>
 
----
+<br>
 
 ## About Me
 
-I'm a Computer Science student at CESAR School who enjoys understanding the logic behind systems and how they work. I'm currently building my skills in Python, JavaScript, C++, HTML and CSS, and putting what I learn into practice through academic and personal projects.
+Hi, I'm **Gabriel Gomes Mendes**, a Computer Science student at **CESAR School**.
 
-I value hands-on experience, knowledge sharing, and building solutions with purpose. I also care about clear, nonviolent communication when working with others.
+I enjoy understanding the logic behind systems and solving problems through technology. I'm currently building my skills in Python, JavaScript, C++, HTML and CSS, putting what I learn into practice through academic and personal projects. I value hands-on work, sharing knowledge and building solutions with a purpose, and I bring nonviolent communication to the way I work with others.
 
-🌐 Portuguese (native) · English
+I'm open to connections, projects and opportunities where I can learn, contribute and grow in tech.
 
----
+<br>
 
-## Technologies & Tools
+## Technologies & Skills
 
 <p>
-  <img src="https://skillicons.dev/icons?i=py,js,cpp,html,css,git,github&theme=dark" alt="Python, JavaScript, C++, HTML5, CSS3, Git, GitHub" />
+  <img src="https://img.shields.io/badge/Python-1a1a1d?style=flat-square&logo=python&logoColor=c9a227" alt="Python">
+  <img src="https://img.shields.io/badge/C++-1a1a1d?style=flat-square&logo=cplusplus&logoColor=c9a227" alt="C++">
+  <img src="https://img.shields.io/badge/JavaScript-1a1a1d?style=flat-square&logo=javascript&logoColor=c9a227" alt="JavaScript">
+  <img src="https://img.shields.io/badge/HTML-1a1a1d?style=flat-square&logo=html5&logoColor=c9a227" alt="HTML">
+  <img src="https://img.shields.io/badge/CSS-1a1a1d?style=flat-square&logo=css3&logoColor=c9a227" alt="CSS">
 </p>
 
----
-
-## What I'm Interested In
-
-*Areas I'm exploring and learning about — not professional specializations.*
-
-- Software Development
-- Programming and Problem Solving
-- Web Development
-- Computer Science
-- Technology and Innovation
-
----
+<br>
 
 ## Featured Projects
 
-### Lumi — 2D Adventure Game
+<table>
+  <tr>
+    <td>
+      <h3><a href="https://github.com/guilhermeabaoliveira/sentinela-log">SentinelaLog</a></h3>
+      <p>
+        An academic Python project that monitors access to a fictional laboratory.
+        It manages users and records access events, classifies risk and flags suspicious activity,
+        and provides auditing, reports and local storage. It runs through a Tkinter graphical interface
+        or from the terminal, and includes an optional Groq-powered AI assistant for querying the records in natural language.
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/Python-1a1a1d?style=flat-square&logo=python&logoColor=c9a227" alt="Python">
+        <img src="https://img.shields.io/badge/Tkinter-1a1a1d?style=flat-square" alt="Tkinter">
+        <img src="https://img.shields.io/badge/Groq-1a1a1d?style=flat-square" alt="Groq">
+      </p>
+      <p><a href="https://github.com/guilhermeabaoliveira/sentinela-log">View repository →</a></p>
+    </td>
+  </tr>
+</table>
 
-An academic project built with **Bitsy Tuxedo**, combining exploration, interactive storytelling, puzzles and pixel art.
+<br>
 
-| | |
-|---|---|
-| **Repository** | _add link here_ |
-| **Demo** | _add image or GIF here_ |
-| **Built with** | Bitsy Tuxedo |
+## Contact
 
-<!--
-Template for new projects — copy, paste and fill in:
-
-### Project Name
-
-Short description (1–2 sentences).
-
-| | |
-|---|---|
-| **Repository** | link |
-| **Demo** | image or GIF |
-| **Built with** | technologies |
--->
-
----
-
-## GitHub Statistics
-
-<p align="center">
-  <img height="150" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=SEU-USERNAME&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=bc8cff" />
-  <img height="150" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USERNAME&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff" />
+<p>
+  <a href="https://www.linkedin.com/in/ggmenda-profile">
+    <img src="https://img.shields.io/badge/LinkedIn-1a1a1d?style=flat-square&logo=linkedin&logoColor=c9a227" alt="LinkedIn">
+  </a>
+  <a href="mailto:SEU_EMAIL_PROFISSIONAL">
+    <img src="https://img.shields.io/badge/Email-1a1a1d?style=flat-square&logo=gmail&logoColor=c9a227" alt="Email">
+  </a>
 </p>
 
-<p align="center">
-  <img alt="Contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=SEU-USERNAME&theme=github-compact&bg_color=0d1117&color=58a6ff&line=bc8cff&point=56d4dd&hide_border=true" />
-</p>
+<br>
 
----
+## My GitHub Activity
 
-<div align="center">
-  <sub>Always learning. Always building.</sub>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mendask/Mendask/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mendask/Mendask/output/github-snake.svg">
+  <img alt="GitHub contribution graph" src="https://raw.githubusercontent.com/Mendask/Mendask/output/github-snake-dark.svg" width="100%">
+</picture>
