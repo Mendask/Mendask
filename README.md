@@ -34,7 +34,7 @@ I'm open to connections, projects and opportunities where I can learn, contribut
   <img src="https://img.shields.io/badge/C++-1a1a1d?style=flat-square&logo=cplusplus&logoColor=c9a227" alt="C++">
   <img src="https://img.shields.io/badge/JavaScript-1a1a1d?style=flat-square&logo=javascript&logoColor=c9a227" alt="JavaScript">
   <img src="https://img.shields.io/badge/HTML-1a1a1d?style=flat-square&logo=html5&logoColor=c9a227" alt="HTML">
-  <img src="https://img.shields.io/badge/CSS-1a1a1d?style=flat-square&logo=css3&logoColor=c9a227" alt="CSS">
+  
 </p>
 
 <hr color="#c9a227">
