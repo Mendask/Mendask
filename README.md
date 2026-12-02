@@ -7,12 +7,9 @@
 ## Contact
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/ggmenda-profile">
-    <img src="https://img.shields.io/badge/LinkedIn-1a1a1d?style=flat-square&logo=linkedin&logoColor=c9a227" alt="LinkedIn">
-  </a>
-  <a href="mailto:SEU_EMAIL_PROFISSIONAL">
-    <img src="https://img.shields.io/badge/Email-1a1a1d?style=flat-square&logo=gmail&logoColor=c9a227" alt="Email">
-  </a>
+  <a href="https://www.linkedin.com/in/ggmenda-profile"><img src="https://img.shields.io/badge/LinkedIn-1a1a1d?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCc+PGNpcmNsZSBjeD0nNC41JyBjeT0nNC41JyByPScyLjMnIGZpbGw9JyNjOWEyMjcnLz48cmVjdCB4PScyLjUnIHk9JzknIHdpZHRoPSc0JyBoZWlnaHQ9JzEyJyBmaWxsPScjYzlhMjI3Jy8+PHBhdGggZD0nTTkuNSA5aDMuOHYxLjdjLjctMS4yIDIuMS0yIDMuOS0yIDMuNCAwIDQuOCAyLjIgNC44IDUuNlYyMWgtNHYtNi4xYzAtMS42LS41LTIuNi0yLTIuNnMtMi41IDEtMi41IDIuNlYyMWgtNHonIGZpbGw9JyNjOWEyMjcnLz48L3N2Zz4=" alt="LinkedIn"></a>
+  <a href="mailto:SEU_EMAIL_PROFISSIONAL"><img src="https://img.shields.io/badge/Email-1a1a1d?style=flat-square&logo=gmail&logoColor=c9a227" alt="Email"></a>
+  <a href="SEU_LINK_DO_PORTFOLIO"><img src="https://img.shields.io/badge/Portfolio-1a1a1d?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzAgMCAyNCAyNCcgZmlsbD0nbm9uZScgc3Ryb2tlPScjYzlhMjI3JyBzdHJva2Utd2lkdGg9JzInPjxjaXJjbGUgY3g9JzEyJyBjeT0nMTInIHI9JzknLz48ZWxsaXBzZSBjeD0nMTInIGN5PScxMicgcng9JzQnIHJ5PSc5Jy8+PHBhdGggZD0nTTMgMTJoMTgnLz48L3N2Zz4=" alt="Portfolio"></a>
 </div>
 
 <hr color="#c9a227">
