@@ -4,15 +4,28 @@
 
 <br>
 
+## Contact
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/ggmenda-profile">
+    <img src="https://img.shields.io/badge/LinkedIn-1a1a1d?style=flat-square&logo=linkedin&logoColor=c9a227" alt="LinkedIn">
+  </a>
+  <a href="mailto:SEU_EMAIL_PROFISSIONAL">
+    <img src="https://img.shields.io/badge/Email-1a1a1d?style=flat-square&logo=gmail&logoColor=c9a227" alt="Email">
+  </a>
+</div>
+
+<hr color="#c9a227">
+
 ## About Me
 
 Hi, I'm **Gabriel Gomes Mendes**, a Computer Science student at **CESAR School**.
 
-I enjoy understanding the logic behind systems and solving problems through technology. I'm currently building my skills in Python, JavaScript, C++, HTML and CSS, putting what I learn into practice through academic and personal projects. I value hands-on work, sharing knowledge and building solutions with a purpose, and I bring nonviolent communication to the way I work with others.
+I enjoy understanding the logic behind systems and solving problems through technology. I'm currently building my skills in Python, JavaScript, C++, HTML and CSS, putting what I learn into practice through personal and academic projects.
 
 I'm open to connections, projects and opportunities where I can learn, contribute and grow in tech.
 
-<br>
+<hr color="#c9a227">
 
 ## Technologies & Skills
 
@@ -24,7 +37,7 @@ I'm open to connections, projects and opportunities where I can learn, contribut
   <img src="https://img.shields.io/badge/CSS-1a1a1d?style=flat-square&logo=css3&logoColor=c9a227" alt="CSS">
 </p>
 
-<br>
+<hr color="#c9a227">
 
 ## Featured Projects
 
@@ -48,20 +61,7 @@ I'm open to connections, projects and opportunities where I can learn, contribut
   </tr>
 </table>
 
-<br>
-
-## Contact
-
-<p>
-  <a href="https://www.linkedin.com/in/ggmenda-profile">
-    <img src="https://img.shields.io/badge/LinkedIn-1a1a1d?style=flat-square&logo=linkedin&logoColor=c9a227" alt="LinkedIn">
-  </a>
-  <a href="mailto:SEU_EMAIL_PROFISSIONAL">
-    <img src="https://img.shields.io/badge/Email-1a1a1d?style=flat-square&logo=gmail&logoColor=c9a227" alt="Email">
-  </a>
-</p>
-
-<br>
+<hr color="#c9a227">
 
 ## My GitHub Activity
 
