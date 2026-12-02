@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/piano-header.gif" alt="Pixel art piano with a sheet of music reading: Gabriel Mendes - Welcome to my profile" width="100%">
+  <img src="piano-header.gif" alt="Pixel art piano with a sheet of music reading: Gabriel Mendes - Welcome to my profile" width="100%">
 </div>
 
 <br>
